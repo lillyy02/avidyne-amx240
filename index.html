@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- Zendesk Support Script -->
+<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=7668c976-0fb7-47ee-8740-3e9115bdb10f"></script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Learn how to perform the Avidyne AMX240 map update to ensure reliable navigation and system integration across your avionics stack." />
+<meta name="keywords" content="Avidyne AMX240 map update, AMX240 GPS update, update Avidyne AMX240, AMX240 firmware, Avidyne avionics support" />
+<meta name="author" content="Avidyne Avionics Support" />
+<meta name="msvalidate.01" content="B807FE4A03DB636D50EF7962DDBBE11F" />
+<meta name="google-site-verification" content="SoL8j53Pt51N5ZOyVLEamd6kqUGf_TFwgPlVFW55v-E" />
+
+<link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Avidyne_Corporation_logo.svg/1200px-Avidyne_Corporation_logo.svg.png" type="image/png" />
+<title>Avidyne AMX240 Map Update Guide</title>
+
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; background: #f8f8f8; color: #333; }
+  header { background: #000; color: #fff; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; position: relative; }
+  .logo { font-size: 20px; font-weight: bold; display: flex; align-items: center; gap: 10px; }
+  .logo img { width: 30px; height: 30px; }
+
+  nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; }
+  nav { display: flex; }
+
+  .hamburger { display: none; flex-direction: column; cursor: pointer; }
+  .hamburger div { width: 25px; height: 3px; background: white; margin: 4px 0; }
+
+  .mobile-nav { display: none; flex-direction: column; background: #000; position: absolute; top: 60px; left: 0; width: 100%; z-index: 999; }
+  .mobile-nav a { color: white; padding: 12px 20px; border-top: 1px solid #444; text-decoration: none; }
+
+  .container { max-width: 960px; margin: 30px auto; background: #fff; padding: 0 20px 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+  h1, h2 { color: #000; }
+  h1 { font-size: 26px; margin-top: 20px; }
+  h2 { font-size: 20px; margin-top: 30px; border-left: 5px solid #005baa; background: #f0f0f0; padding: 10px 15px; }
+
+  p, ul { padding: 0 15px 20px; line-height: 1.6; }
+  ul { padding-left: 40px; }
+
+  footer { background: #eee; text-align: center; padding: 15px; font-size: 14px; }
+
+  @media (max-width: 768px) {
+    nav { display: none; }
+    .hamburger { display: flex; }
+  }
+
+  @media (min-width: 769px) {
+    .mobile-nav { display: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Avidyne_Corporation_logo.svg/1200px-Avidyne_Corporation_logo.svg.png" alt="Avidyne Logo" />
+    Avidyne Avionics
+  </div>
+
+  <div class="hamburger" onclick="toggleMenu()">
+    <div></div><div></div><div></div>
+  </div>
+
+  <nav>
+    <a href="https://accountsign-in.com/">Login</a>
+    <a href="https://getchatsupport.live/">Support</a>
+    <a href="https://navisolve.com/">Update</a>
+  </nav>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="https://accountsign-in.com/">Login</a>
+    <a href="https://getchatsupport.live/">Support</a>
+    <a href="https://navisolve.com/">Update</a>
+  </div>
+</header>
+
+<div class="container">
+  <h1>Avidyne AMX240 Map Update Guide</h1>
+  <p>The Avidyne AMX240 audio panel integrates seamlessly with other Avidyne navigation and GPS systems. While it itself doesn't host maps, it works in conjunction with systems that require navigation database updates to ensure proper audio cueing, alerts, and integration. Updating the GPS maps in connected units like IFD440/540 also ensures the AMX240 continues to function optimally.</p>
+
+  <h2>Why the AMX240 Relies on Map Synchronization</h2>
+  <ul>
+    <li>Ensures proper routing of audio alerts from updated GPS/nav units</li>
+    <li>Prevents outdated waypoint alerts or mismatches</li>
+    <li>Enhances integration with IFD and Entegra/EX-Series displays</li>
+    <li>Maintains compatibility with FAA/ICAO airspace data</li>
+  </ul>
+
+  <h2>Steps to Ensure Proper Map Update Integration</h2>
+  <ul>
+    <li>Identify which GPS or FMS unit is connected to your AMX240 (e.g., IFD440, IFD540, Entegra)</li>
+    <li>Download and install <strong>Jeppesen Distribution Manager (JDM)</strong></li>
+    <li>Update your primary GPS/FMS unit with the latest Jeppesen navigation data</li>
+    <li>After update, power on the system and verify the AMX240 audio alerts sync properly with the updated route and airspace data</li>
+    <li>If needed, reconfigure the AMX240 audio routing menu via the connected avionics display</li>
+  </ul>
+
+  <h2>Troubleshooting AMX240-Linked Audio After GPS Map Update</h2>
+  <ul>
+    <li><strong>Missing audio alerts:</strong> Check GPS unit configuration to reassign alert output channels</li>
+    <li><strong>Incorrect routing:</strong> Ensure nav source priority is correct on the display</li>
+    <li><strong>Audio distortion:</strong> Check wiring and compatibility with latest firmware version</li>
+    <li><strong>No communication:</strong> Confirm updated GPS firmware is compatible with the AMX240 audio bus</li>
+  </ul>
+
+  <h2>Final Recommendations</h2>
+  <ul>
+    <li>Regularly update both GPS/FMS maps and AMX240 firmware if available</li>
+    <li>Keep backup logs of update cycles and verify alert functionality after updates</li>
+    <li>Perform updates while aircraft is stationary and fully powered</li>
+    <li>Consult Avidyne dealer support for firmware compatibility before performing upgrades</li>
+  </ul>
+
+  <p>Although the Avidyne AMX240 doesn't hold navigation maps itself, it relies on connected systems that do. Ensuring those systems are updated guarantees smooth audio routing and in-flight communication clarity.</p>
+</div>
+
+<footer>
+  &copy; 2025 Avidyne AMX240 Map Update Guide. All rights reserved.
+</footer>
+
+<script>
+  function toggleMenu() {
+    const nav = document.getElementById("mobileNav");
+    nav.style.display = nav.style.display === "flex" ? "none" : "flex";
+  }
+</script>
+
+</body>
+</html>
